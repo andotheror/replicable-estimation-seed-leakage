@@ -4,6 +4,6 @@
 
 How much adversarial replacement can a replicable Gaussian mean estimator tolerate?
 
-Revealing the random seed reduces the tolerable fraction by a factor of order the square root of dimension. Bounds for finite attack menus and mutual information quantify partial disclosure. The accuracy target is Euclidean distance, and two independently corrupted samples must produce exactly the same vector when the estimator reuses its seed. With a hidden seed the contamination threshold scales as accuracy times disagreement tolerance divided by the square root of dimension, whereas exposing the seed changes the denominator to the dimension itself. Both endpoint guarantees use the optimal clean sample size.
+Revealing the random seed reduces the tolerable fraction by a factor of order the square root of dimension. Bounds for finite attack menus and mutual information quantify partial disclosure. The accuracy target is Euclidean distance, and two independently corrupted samples must produce exactly the same vector when the estimator reuses its seed. In dimension d, with Euclidean error r and small disagreement tolerance ρ, the tolerable replacement fraction is Θ(rρ/√d) for a hidden seed and Θ(rρ/d) for an exposed seed. Both endpoint guarantees use the optimal clean sample size.
 
 Keywords: robust statistics, replicability, Gaussian mean estimation
